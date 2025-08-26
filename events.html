@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f0f12" />
+    <title>Amadí — Fashion House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&family=Playfair+Display:wght@400;600;800&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header" data-component="header">
+      <div class="container header__bar">
+        <a class="brand" href="index.html" aria-label="Amadí Home">
+          <svg
+            class="brand__mark"
+            viewBox="0 0 64 64"
+            aria-hidden="true"
+            focusable="false">
+            <circle cx="32" cy="32" r="30" class="brand__ring"></circle>
+            <path d="M16 44 L32 12 L48 44 M24 44 L40 44" class="brand__glyph" />
+          </svg>
+          <span class="brand__name">AMADÍ</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <button
+            class="nav__toggle"
+            data-js="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-menu">
+            <span class="sr-only">Toggle navigation</span>
+            ☰
+          </button>
+          <ul id="nav-menu" class="nav__list" data-js="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Collection</a></li>
+            <li><a href="trustees.html">Board</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Appointments</a></li>
+          </ul>
+        </nav>
+        <button
+          class="btn btn--ghost"
+          data-js="theme-toggle"
+          aria-pressed="false"
+          aria-label="Toggle theme">
+          ◐
+        </button>
+      </div>
+
+      <!-- Global marquee (appears on all pages) -->
+      <div class="marquee" role="region" aria-label="Latest">
+        <div class="marquee__track" data-js="marquee-track">
+          <span>Upcoming: Pop-up runway — Oct 4, 2025 • Lagos</span>
+          <span>New Capsule: Òdodo — FW25</span>
+          <span>Book studio fitting • Limited slots</span>
+          <span>Internship program opens Sept 15</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <header class="section__head">
+        <h1 class="h3">Upcoming Events</h1>
+        <p class="muted">Catch Amadí on the road.</p>
+      </header>
+
+      <div class="grid grid--cards">
+        <article class="card event" data-date="2025-10-04T17:00:00+01:00">
+          <div class="card__body">
+            <h3 class="h5">Lagos Pop-up Runway</h3>
+            <p class="muted">Private rooftop, Victoria Island.</p>
+            <div
+              class="countdown"
+              data-js="countdown"
+              data-date="2025-10-04T17:00:00+01:00"></div>
+          </div>
+        </article>
+        <article class="card event" data-date="2025-11-12T19:30:00+01:00">
+          <div class="card__body">
+            <h3 class="h5">Accra Night Market</h3>
+            <p class="muted">Collab showcase with local artisans.</p>
+            <div
+              class="countdown"
+              data-js="countdown"
+              data-date="2025-11-12T19:30:00+01:00"></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- <section class="section">
+    <h2 class="h4">DOM Structure</h2>
+    <button class="btn" data-js="show-dom">Show DOM Structure</button>
+    <div id="dom-viewer" class="dom-viewer" hidden></div>
+  </section> -->
+    </main>
+    <footer class="site-footer">
+      <div class="container grid grid--footer">
+        <div>
+          <h3 class="h6">Amadí Fashion House</h3>
+          <p class="muted">
+            Designing timeless pieces with a modern African soul.
+          </p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="list--inline gap-3">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Collection</a></li>
+            <li><a href="trustees.html">Board</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Appointments</a></li>
+          </ul>
+        </nav>
+        <form
+          class="newsletter"
+          data-component="newsletter"
+          data-js="newsletter-form">
+          <label for="news-email" class="sr-only">Email address</label>
+          <input
+            id="news-email"
+            type="email"
+            placeholder="Join our newsletter"
+            required />
+          <button class="btn">Subscribe</button>
+          <small class="form-hint" aria-live="polite"></small>
+        </form>
+      </div>
+      <div class="container footer__meta">
+        <small
+          >© <span data-js="year"></span> Amadí. All rights reserved.</small
+        >
+      </div>
+    </footer>
+  </body>
+</html>
